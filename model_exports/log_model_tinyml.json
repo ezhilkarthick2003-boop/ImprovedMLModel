@@ -1,0 +1,18 @@
+{
+  "model_type": "logarithmic",
+  "feature": "deltaV_mean",
+  "formula": "size_mm = a*ln(X) + b",
+  "a_float": 2.511940393364118,
+  "b_float": 6.670390877158803,
+  "fixed_point": {
+    "format": "Q16.16",
+    "scale": 65536,
+    "a_q16": 164623,
+    "b_q16": 437151
+  },
+  "x_domain_volts": {
+    "x_min": 0.19416705555555536,
+    "x_max": 3.0664877193333333,
+    "note": "Clamp X to [x_min, x_max] before ln(X) to avoid log(0)/out-of-range."
+  }
+}

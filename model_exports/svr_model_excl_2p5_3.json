@@ -1,0 +1,18 @@
+{
+  "model_type": "SVR",
+  "excluded_sizes": [
+    2.5,
+    3.0
+  ],
+  "features": [
+    "deltaV_mean"
+  ],
+  "best_params": {
+    "svr__C": 300,
+    "svr__epsilon": 0.2,
+    "svr__gamma": 0.1,
+    "svr__kernel": "rbf"
+  },
+  "rmse_mm": 0.7036498093952165,
+  "r2": 0.7866757053445963
+}

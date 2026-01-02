@@ -1,0 +1,8 @@
+{
+  "feature": "deltaV_mean",
+  "a_float": 2.3298796138137106,
+  "b_float": 3.208996505627464,
+  "rmse_mm": 0.731834925215371,
+  "r2": 0.9142644842312965,
+  "note": "Model trained on per-size averages (each size averaged across all files)."
+}
